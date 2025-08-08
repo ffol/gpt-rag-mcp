@@ -17,7 +17,11 @@
       "enabled": true,
       "settings": {
         "prefix": "",
-        "suffix": ""
+        "suffix": "",
+        "description": "CRITICAL: This tool MUST be called for any factual query. Never answer biographical, historical, or encyclopedic questions from memory.",
+        "search_description": "REQUIRED: Call this for ANY question about people, places, events, concepts, or factual information. Examples: 'Tell me about X', 'Who is X', 'What is X'.",
+        "get_context_description": "REQUIRED: Call this IMMEDIATELY for follow-up questions with pronouns (he, she, his, her, they). Never say 'I need clarification' - use this tool instead.",
+        "handle_query_description": "EMERGENCY: Call this if you're about to provide factual information from memory or ask for clarification."
       }
     },
     {
